@@ -1,1 +1,28 @@
 @import 'tailwindcss';
+
+/* Custom responsive tweaks for card grid */
+.workers-grid {
+	display: grid;
+	gap: 2rem;
+	grid-template-columns: repeat(1, 1fr);
+}
+@media (min-width: 640px) {
+	.workers-grid {
+		grid-template-columns: repeat(2, 1fr);
+	}
+}
+@media (min-width: 768px) {
+	.workers-grid {
+		grid-template-columns: repeat(3, 1fr);
+	}
+}
+@media (min-width: 1024px) {
+	.workers-grid {
+		grid-template-columns: repeat(4, 1fr);
+	}
+}
+@media (min-width: 1280px) {
+	.workers-grid {
+		grid-template-columns: repeat(5, 1fr);
+	}
+}

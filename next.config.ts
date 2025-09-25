@@ -1,10 +1,21 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
-  images:{
-    domains: ['images.unsplash.com','randomuser.me'],
-  }
+  output: "standalone", // ensures Vercel can serve the build
+
+  images: {
+    domains: ["images.unsplash.com", "randomuser.me"],
+  },
+
+  // Optional: fallback for SPA-style routing
+  async rewrites() {
+    return [
+      {
+        source: "/(.*)",
+        destination: "/",
+      },
+    ];
+  },
 };
 
 export default nextConfig;
