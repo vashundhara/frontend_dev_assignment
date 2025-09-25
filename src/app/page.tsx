@@ -189,13 +189,14 @@ export default function WorkersPage() {
             >
               <div className="w-full h-48 relative">
                 <Image
-                  src={worker.image}
-                  alt={worker.name}
-                  fill
-                  className="object-cover"
-                  loading="lazy"
-                  priority={false}
-                />
+                  
+  src={worker.image}
+  alt={worker.name}
+  fill
+  className="object-cover"
+  loading="lazy"
+  unoptimized
+/>
               </div>
               <div className="p-5 flex flex-col flex-1 justify-between">
                 <h2 className="text-lg font-bold text-gray-900 mb-1 truncate">{worker.name}</h2>
